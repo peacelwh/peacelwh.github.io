@@ -47,7 +47,7 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models
 
-[**Wenhao Li**](https://openreview.net/profile?id=~Wenhao_Li19), [Changfeng Sun](https://openreview.net/profile?id=~Changfeng_Sun1), [Yuhao Wei](https://openreview.net/profile?id=~Yuhao_Wei5), [Liang Han](https://openreview.net/profile?id=~Liang_Han4), [Yilong Yin](https://openreview.net/profile?id=~Yilong_Yin1), [Liqiang Nie](https://openreview.net/profile?id=~Liqiang_Nie2)
+**Wenhao Li**, Changfeng Sun, Yuhao Wei, Liang Han, Yilong Yin, Liqiang Nie
 
 _AAAI 2027_
 
