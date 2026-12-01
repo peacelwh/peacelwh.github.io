@@ -27,7 +27,7 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉 One first-authored paper and one co-authored paper have been accepted by AAAI 2027!
+- *2026.12*: &nbsp;🎉 One paper and co-authored paper are accepted by AAAI 2027!
 - *2026.12*: &nbsp;🎉 Won Third Prize in RoboSynChallenge at the NeurIPS 2026 Competition Workshop!
 - *2026.11*: &nbsp;🎉 Awarded the National Scholarship!
 - *2026.10*: &nbsp;🎉 入选中国科协青培博士生专项！
