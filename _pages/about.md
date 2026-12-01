@@ -27,6 +27,7 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One first-authored paper and one co-authored paper have been accepted by AAAI 2027!
 - *2026.12*: &nbsp;🎉 Won Third Prize in RoboSynChallenge at the NeurIPS 2026 Competition Workshop!
 - *2026.11*: &nbsp;🎉 Awarded the National Scholarship!
 - *2026.10*: &nbsp;🎉 入选中国科协青培博士生专项！
@@ -40,6 +41,20 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 
 # 📝 Publications 
+<!-- Paper6 -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/StateVLA.png' alt="StateVLA framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models
+
+[**Wenhao Li**](https://openreview.net/profile?id=~Wenhao_Li19), [Changfeng Sun](https://openreview.net/profile?id=~Changfeng_Sun1), [Yuhao Wei](https://openreview.net/profile?id=~Yuhao_Wei5), [Liang Han](https://openreview.net/profile?id=~Liang_Han4), [Yilong Yin](https://openreview.net/profile?id=~Yilong_Yin1), [Liqiang Nie](https://openreview.net/profile?id=~Liqiang_Nie2)
+
+_AAAI 2027_
+
+</div>
+</div>
+
+
 <!-- Paper5 -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/SemMSA.png' alt="SemMSA framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
