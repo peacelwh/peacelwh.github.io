@@ -51,6 +51,8 @@ StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Act
 
 _AAAI 2027_
 
+[**Code**](https://github.com/peacelwh/StateVLA)
+
 </div>
 </div>
 
