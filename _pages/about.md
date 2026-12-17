@@ -27,6 +27,7 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One paper is accepted by ICLR 2027!
 - *2026.12*: &nbsp;🎉 One paper and co-authored paper are accepted by AAAI 2027!
 - *2026.12*: &nbsp;🎉 Won Third Prize in RoboSynChallenge at the NeurIPS 2026 Competition Workshop!
 - *2026.11*: &nbsp;🎉 Awarded the National Scholarship!
@@ -41,6 +42,20 @@ My research focuses on multimodal perception, learning, and interaction with the
 
 
 # 📝 Publications 
+<!-- Paper7 -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/Consensus-Complement.png' alt="Consensus-Complement Subspace Fusion framework for multimodal sentiment analysis" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Consensus-Complement Subspace Fusion for Multimodal Sentiment Analysis
+
+**Wenhao Li**, Xusheng Liang, Chong Xiao, Taihua Chen, Qiangchang Wang, Rundong He, Pu Wang, Zhibin Wu, Yilong Yin
+
+_ICLR 2027_
+
+</div>
+</div>
+
+
 <!-- Paper6 -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/StateVLA.png' alt="StateVLA framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
