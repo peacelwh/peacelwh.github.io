@@ -57,6 +57,20 @@ _AAAI 2027_
 </div>
 
 
+<!-- PeaceVLA -->
+<div class='paper-box'><div class='paper-box-image'><div style="max-width: 400px;"><div class="badge" style="position: static; display: inline-block; margin-top: 0;">NeurIPS 2026 Competition</div><img src='images/PeaceVLA.png' alt="PeaceVLA sim-real co-training and guarded execution for dual-arm manipulation" width="100%" style="display: block;"></div></div>
+<div class='paper-box-text' markdown="1">
+
+Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
+
+**Wenhao Li**, Yurong Liu, Kai Kang, Yilong Yin, Liqiang Nie
+
+_NeurIPS 2026 RoboSynChallenge Competition Third Prize_
+
+</div>
+</div>
+
+
 <!-- Paper5 -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/SemMSA.png' alt="SemMSA framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
