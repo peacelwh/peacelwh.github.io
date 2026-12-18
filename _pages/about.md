@@ -82,7 +82,7 @@ Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulatio
 
 _NeurIPS 2026 RoboSynChallenge Competition Third Prize_
 
-[**Code**](https://github.com/peacelwh/robosyn_team_submission)
+[**Paper**](https://arxiv.org/abs/2612.27965) &emsp; [**Code**](https://github.com/peacelwh/robosyn_team_submission)
 
 </div>
 </div>
